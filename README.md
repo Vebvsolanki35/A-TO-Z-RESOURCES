@@ -481,6 +481,7 @@ Sem 6    → Placements — be ready
 | Sawaal.com | Topic-wise with solutions | [sawaal.com](https://sawaal.com) |
 | Testpot | Mixed aptitude | [testpot.com](https://testpot.com) |
 | Freedu.in | Free aptitude tests | [freedu.in](https://freedu.in) |
+| ModuMath 🆕 | Algebra word problems: worked steps and a similar question to practise. Free sign-up coins, one per explanation or new question. | [math.hjinlabs.com](https://math.hjinlabs.com/?lang=en&utm_source=india_atz_aptitude&utm_medium=community&utm_campaign=india_math) |
 
 ---
 
